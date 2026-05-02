@@ -126,50 +126,26 @@ export const FRONTEND_SKILL = [
     height: 65,
   },
   {
-    skill_name: "Tailwind CSS",
-    image: "tailwind.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "Material UI",
-    image: "mui.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "React",
+    skill_name: "React.js",
     image: "react.png",
     width: 80,
     height: 80,
   },
   {
-    skill_name: "Redux",
-    image: "redux.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "React Query",
-    image: "reactquery.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "TypeScript",
-    image: "ts.png",
-    width: 80,
-    height: 80,
-  },
-  {
-    skill_name: "Next.js 14",
-    image: "next.png",
-    width: 80,
-    height: 80,
+    skill_name: "React Native",
+    image: "reactnative.png",
+    width: 70,
+    height: 70,
   },
 ] as const;
 
 export const BACKEND_SKILL = [
+  {
+    skill_name: "Python",
+    image: "go.png",
+    width: 60,
+    height: 60,
+  },
   {
     skill_name: "Node.js",
     image: "node.png",
@@ -183,74 +159,67 @@ export const BACKEND_SKILL = [
     height: 80,
   },
   {
+    skill_name: "FastAPI",
+    image: "go.png",
+    width: 60,
+    height: 60,
+  },
+  {
     skill_name: "MongoDB",
     image: "mongodb.png",
     width: 40,
     height: 40,
   },
   {
-    skill_name: "Firebase",
-    image: "firebase.png",
-    width: 55,
-    height: 55,
-  },
-  {
-    skill_name: "PostgreSQL",
-    image: "postgresql.png",
-    width: 70,
-    height: 70,
-  },
-  {
-    skill_name: "MySQL",
+    skill_name: "SQL",
     image: "mysql.png",
     width: 70,
     height: 70,
   },
   {
-    skill_name: "Prisma",
-    image: "prisma.png",
-    width: 70,
-    height: 70,
-  },
-  {
-    skill_name: "Graphql",
-    image: "graphql.png",
-    width: 80,
-    height: 80,
+    skill_name: "NoSQL",
+    image: "mongodb.png",
+    width: 40,
+    height: 40,
   },
 ] as const;
 
 export const FULLSTACK_SKILL = [
   {
-    skill_name: "React Native",
-    image: "reactnative.png",
-    width: 70,
-    height: 70,
+    skill_name: "Kotlin",
+    image: "go.png",
+    width: 60,
+    height: 60,
   },
   {
-    skill_name: "Tauri",
-    image: "tauri.png",
-    width: 70,
-    height: 70,
-  },
-  {
-    skill_name: "Docker",
+    skill_name: "Git",
     image: "docker.png",
     width: 70,
     height: 70,
   },
-
   {
-    skill_name: "Figma",
-    image: "figma.png",
-    width: 50,
-    height: 50,
+    skill_name: "GitHub",
+    image: "docker.png",
+    width: 70,
+    height: 70,
   },
 ] as const;
 
 export const OTHER_SKILL = [
   {
-    skill_name: "Go",
+    skill_name: "K-means",
+    image: "go.png",
+    width: 60,
+    height: 60,
+  },
+  {
+    skill_name: "Pandas",
+    image: "go.png",
+    width: 60,
+    height: 60,
+  },
+  {
+    skill_name: "NumPy",
     image: "go.png",
     width: 60,
     height: 60,
@@ -259,23 +228,23 @@ export const OTHER_SKILL = [
 
 export const PROJECTS = [
   {
-    title: "Modern Next.js 14 Portfolio",
+    title: "Safer Route AI",
     description:
-      'Embark on a journey through my professional evolution with the "Modern Next.js Portfolio" - a dynamic showcase of my skills, experiences, and passion for web development. Crafted with precision and powered by Next.js, this portfolio is more than just a static display; it\'s an immersive experience that reflects the cutting edge of modern web technologies.',
+      'An intelligent mobile application that helps users find the safest routes for their journeys. Using advanced AI algorithms and real-time data, this app analyzes crime statistics, traffic patterns, and user feedback to recommend the most secure paths for walking, driving, or commuting.',
     image: "/projects/project-1.png",
     link: "https://example.com",
   },
   {
-    title: "Interactive Cards Portfolio",
+    title: "Particle Portfolio",
     description:
-      'Step into the extraordinary world of my professional journey through the "Interactive Cards Portfolio" - an innovative and visually captivating platform that redefines the traditional portfolio experience. Ditching the conventional static layout, this portfolio leverages interactive cards to showcase my skills, projects, and personality in an engaging and dynamic manner.',
+      'A stunning interactive portfolio featuring dynamic particle effects and smooth animations. This modern web application showcases projects and skills through an engaging visual experience with Three.js particle systems that respond to user interactions, creating a memorable and immersive browsing experience.',
     image: "/projects/project-2.png",
     link: "https://example.com",
   },
   {
-    title: "Space Themed Website",
+    title: "Resume Analyzer",
     description:
-      'Embark on an interstellar journey with my "Space Themed Website", a mesmerizing space-themed website that invites you to explore the cosmic wonders beyond our world. Immerse yourself in an awe-inspiring digital experience that blends cutting-edge design with the mysteries of the universe.',
+      'An AI-powered tool that analyzes resumes and provides intelligent feedback to job seekers. This application uses natural language processing and machine learning to evaluate resume content, suggest improvements, match skills with job descriptions, and help candidates optimize their applications for better results.',
     image: "/projects/project-3.png",
     link: "https://example.com",
   },
